@@ -8,7 +8,7 @@ A minimal, bare-metal hardware-accelerated inference engine built from scratch i
 * **Inference Latency:** **3.64 ms** end-to-end MNIST inference latency driven by a zero-copy binary serialization weight loader.
 
 ## 🛠️ Tech Stack & Tools
-* **Languages:** C++17, Python (Weight Generation Pipeline)
+* **Languages:** C++20, Python (Weight Generation Pipeline)
 * **Hardware Acceleration API:** Metal API (`metal-cpp` bindings)
 * **Build System:** CMake, Ninja
 
